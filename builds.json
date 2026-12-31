@@ -1,6 +1,6 @@
 {
-  "patch": "26.21",
-  "atualizado": "2026-10-28",
+  "patch": "26.24",
+  "atualizado": "2026-12-31",
   "campeoes": {
     "Fiddlesticks": {
       "pagina": {
@@ -31,7 +31,7 @@
       "itens": [
         "Malignance",
         "Sorcerer's Shoes",
-        "Liandry's Torment",
+        "Shadowflame",
         "Zhonya's Hourglass"
       ],
       "ajustes": "mago",
@@ -102,8 +102,8 @@
       "itens": [
         "Ardent Censer",
         "Ionian Boots of Lucidity",
-        "Mikael's Blessing",
-        "Moonstone Renewer"
+        "Moonstone Renewer",
+        "Shurelya's Battlesong"
       ],
       "ajustes": "encantador"
     },
@@ -168,7 +168,7 @@
       "funcao": "UTILITY",
       "runas": "Cometa Arcano",
       "itens": [
-        "Blackfire Torch",
+        "Liandry's Torment",
         "Ionian Boots of Lucidity",
         "Zhonya's Hourglass",
         "Rylai's Crystal Scepter"
